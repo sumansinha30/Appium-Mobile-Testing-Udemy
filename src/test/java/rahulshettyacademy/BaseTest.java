@@ -28,7 +28,7 @@ public class BaseTest {
     public void ConfigureAppium() throws URISyntaxException, MalformedURLException {
         //Code to start the Server
         service = new AppiumServiceBuilder()
-                .withAppiumJS(new File("C://Users//10826189//AppData//Roaming//npm//node_modules//appium//build//lib//main.js"))
+                .withAppiumJS(new File("C://Users//Acer//AppData//Roaming//npm//node_modules//appium//build//lib//main.js"))
                 .withIPAddress("127.0.0.1").usingPort(4723)
                 .withArgument(GeneralServerFlag.ALLOW_INSECURE, "*:chromedriver_autodownload")
                 .withArgument(GeneralServerFlag.LOG_LEVEL, "debug").build();
@@ -44,12 +44,13 @@ public class BaseTest {
 
     private static UiAutomator2Options getUiAutomator2Options() {
         UiAutomator2Options options = new UiAutomator2Options();
-        options.setDeviceName("Pixel 9 Pro API 36.0");
-        //options.setApp("C://Users//10826189//OneDrive - LTIMindtree//Desktop//Appium//src//test//java//resources//ApiDemos-debug.apk");
-        options.setApp("C://Users//10826189//OneDrive - LTIMindtree//Desktop//Appium//src//test//java//resources//General-Store.apk");
+        options.setDeviceName("Pixel 8 Pro API 37.0");
+        //options.setApp(System.getProperty("user.dir") + "\\src\\test\\java\\resources\\ApiDemos-debug.apk");
+        options.setApp(System.getProperty("user.dir") + "\\src\\test\\java\\resources\\General-Store.apk");
 
         // Helpful for hybrid (optional but recommended)
         options.setCapability("appium:autoWebview", false); // we will switch manually
+        //options.setCapability("appium:skipServerInstallation", true);
         options.setCapability("appium:newCommandTimeout", 120);
         return options;
     }

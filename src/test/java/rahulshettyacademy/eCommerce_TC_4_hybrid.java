@@ -66,9 +66,9 @@ public class eCommerce_TC_4_hybrid extends BaseTest {
         }
 
         driver.context("WEBVIEW_com.androidsample.generalstore");
-        //driver.findElement(By.name("q")).sendKeys("Rahul shetty academy");
-        //driver.findElement(By.name("q")).sendKeys(Keys.ENTER);
-        //driver.pressKey(new KeyEvent(AndroidKey.BACK));
+        driver.findElement(By.name("q")).sendKeys("Rahul shetty academy");
+        driver.findElement(By.name("q")).sendKeys(Keys.ENTER);
+        driver.pressKey(new KeyEvent(AndroidKey.BACK));
         driver.context("NATIVE_APP");
         Thread.sleep(6000);
     }
